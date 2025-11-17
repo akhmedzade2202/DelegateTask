@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\Algoritm\DelegateTask\DelegateTask\bin\Debug\net8.0\DelegateTask.exe
+C:\Users\User\Desktop\Algoritm\DelegateTask\DelegateTask\bin\Debug\net8.0\DelegateTask.deps.json
+C:\Users\User\Desktop\Algoritm\DelegateTask\DelegateTask\bin\Debug\net8.0\DelegateTask.runtimeconfig.json
+C:\Users\User\Desktop\Algoritm\DelegateTask\DelegateTask\bin\Debug\net8.0\DelegateTask.dll
+C:\Users\User\Desktop\Algoritm\DelegateTask\DelegateTask\bin\Debug\net8.0\DelegateTask.pdb
+C:\Users\User\Desktop\Algoritm\DelegateTask\DelegateTask\obj\Debug\net8.0\DelegateTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Algoritm\DelegateTask\DelegateTask\obj\Debug\net8.0\DelegateTask.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Algoritm\DelegateTask\DelegateTask\obj\Debug\net8.0\DelegateTask.AssemblyInfo.cs
+C:\Users\User\Desktop\Algoritm\DelegateTask\DelegateTask\obj\Debug\net8.0\DelegateTask.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Algoritm\DelegateTask\DelegateTask\obj\Debug\net8.0\DelegateTask.sourcelink.json
+C:\Users\User\Desktop\Algoritm\DelegateTask\DelegateTask\obj\Debug\net8.0\DelegateTask.dll
+C:\Users\User\Desktop\Algoritm\DelegateTask\DelegateTask\obj\Debug\net8.0\refint\DelegateTask.dll
+C:\Users\User\Desktop\Algoritm\DelegateTask\DelegateTask\obj\Debug\net8.0\DelegateTask.pdb
+C:\Users\User\Desktop\Algoritm\DelegateTask\DelegateTask\obj\Debug\net8.0\DelegateTask.genruntimeconfig.cache
+C:\Users\User\Desktop\Algoritm\DelegateTask\DelegateTask\obj\Debug\net8.0\ref\DelegateTask.dll
